@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Servidor FTP</string>
+
+    <!-- Estado -->
+    <string name="status_stopped">Parado</string>
+    <string name="status_running">No ar</string>
+    <string name="status_failed">Falhou</string>
+    <string name="status_hint_stopped">Toque em Iniciar para liberar o acesso às pastas deste celular.</string>
+    <string name="status_hint_running">Use o endereço abaixo com o usuário e a senha em qualquer app de FTP.</string>
+    <string name="status_no_network">Sem rede. Conecte no Wi-Fi ou ative os dados móveis.</string>
+
+    <!-- Ações -->
+    <string name="action_start">Iniciar servidor</string>
+    <string name="action_stop">Parar</string>
+    <string name="action_stop_server">Parar servidor</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_grant">Conceder</string>
+    <string name="action_choose">Escolher</string>
+    <string name="action_generate">Gerar nova</string>
+    <string name="action_clear_log">Limpar registro</string>
+    <string name="action_battery">Ignorar otimização de bateria</string>
+
+    <!-- Endereços e credenciais -->
+    <string name="section_addresses">Endereços para conectar</string>
+    <string name="section_credentials">Credenciais</string>
+    <string name="label_user">Usuário</string>
+    <string name="label_password">Senha</string>
+    <string name="label_show_password">Mostrar senha</string>
+    <string name="copied">Copiado: %1$s</string>
+    <string name="tls_fingerprint">Impressão digital do certificado (SHA-256)</string>
+
+    <!-- Permissões -->
+    <string name="perm_title">Acesso a todos os arquivos</string>
+    <string name="perm_body">Sem essa permissão o servidor só enxerga a pasta privada do app. Conceda para acessar o celular inteiro.</string>
+    <string name="perm_granted">Permissão concedida.</string>
+    <string name="perm_notif_body">Permita as notificações: é por elas que o Android mantém o servidor vivo em segundo plano.</string>
+
+    <!-- Configurações -->
+    <string name="section_settings">Configurações</string>
+    <string name="settings_locked">Pare o servidor para alterar as configurações.</string>
+    <string name="label_port">Porta</string>
+    <string name="label_root">Pasta raiz</string>
+    <string name="label_pasv">Faixa de portas passivas</string>
+    <string name="label_external_ip">IP externo a anunciar (opcional)</string>
+    <string name="label_max_clients">Máximo de clientes</string>
+    <string name="label_idle">Tempo ocioso (segundos)</string>
+    <string name="opt_anonymous">Permitir acesso anônimo</string>
+    <string name="opt_anonymous_desc">Qualquer um na rede entra sem senha. Deixe desligado.</string>
+    <string name="opt_read_only">Somente leitura</string>
+    <string name="opt_read_only_desc">Bloqueia enviar, apagar, mover e renomear.</string>
+    <string name="opt_tls">Aceitar FTPS (AUTH TLS)</string>
+    <string name="opt_tls_desc">Criptografa senha e arquivos quando o cliente pedir.</string>
+    <string name="opt_tls_required">Exigir FTPS</string>
+    <string name="opt_tls_required_desc">Recusa login sem criptografia. Ligue ao expor fora de casa.</string>
+    <string name="opt_boot">Iniciar junto com o celular</string>
+    <string name="opt_awake">Manter Wi-Fi e CPU ativos</string>
+    <string name="opt_awake_desc">Evita que transferências longas caiam com a tela apagada.</string>
+    <string name="opt_wifi_only">Somente Wi-Fi</string>
+    <string name="opt_wifi_only_desc">Desligado, o servidor também responde pelos dados móveis.</string>
+
+    <!-- Clientes -->
+    <string name="section_clients">Clientes conectados</string>
+    <string name="no_clients">Nenhum cliente conectado.</string>
+    <string name="client_line">%1$s · %2$s</string>
+
+    <!-- Registro -->
+    <string name="section_log">Registro</string>
+    <string name="log_empty">Sem atividade ainda.</string>
+
+    <!-- Pasta raiz -->
+    <string name="root_title">Escolher pasta raiz</string>
+    <string name="root_internal">Armazenamento interno</string>
+    <string name="root_sdcard">Cartão SD</string>
+    <string name="root_custom">Digitar caminho…</string>
+    <string name="root_invalid">Essa pasta não existe ou não pode ser lida.</string>
+
+    <!-- Notificação -->
+    <string name="notif_channel">Servidor em execução</string>
+    <string name="notif_channel_desc">Mostra o endereço enquanto o servidor FTP está no ar.</string>
+    <string name="notif_starting">Iniciando…</string>
+    <string name="notif_stopped">Parado</string>
+    <string name="notif_running">No ar em %1$s</string>
+    <string name="notif_running_clients">No ar em %1$s · %2$d cliente(s)</string>
+    <string name="notif_no_network">No ar, mas sem endereço de rede</string>
+
+    <!-- Erros -->
+    <string name="err_root_missing">A pasta raiz não existe: %1$s</string>
+    <string name="err_port">Use uma porta entre 1024 e 65535.</string>
+    <string name="err_pasv">Faixa passiva inválida.</string>
+    <string name="err_user_empty">Informe um usuário e uma senha.</string>
+
+    <!-- Dica sobre dados móveis -->
+    <string name="hint_mobile_title">Sobre conectar pelos dados móveis</string>
+    <string name="hint_mobile_body">O servidor já escuta na interface de dados móveis. Mas a operadora quase sempre coloca o celular atrás de um NAT compartilhado (CGNAT), e aí o IP que aparece aqui não é alcançável pela internet.\n\nO que funciona na prática:\n• Roteador de hotspot do próprio celular — outros aparelhos conectam direto.\n• Uma VPN entre seus dispositivos (Tailscale, ZeroTier, WireGuard): o servidor passa a responder no IP da VPN de qualquer lugar, e é bem mais seguro que expor FTP na internet.\n• Se a sua operadora fornecer IP público, preencha o campo de IP externo e libere a porta.</string>
+</resources>

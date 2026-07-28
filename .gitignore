@@ -1,0 +1,21 @@
+# --- NUNCA versionar: chave de assinatura e suas senhas ---
+app/keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# --- ambiente local ---
+local.properties
+env.sh
+.idea/
+*.iml
+
+# --- artefatos de build ---
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+*.apk
+*.aab
+.kotlin/

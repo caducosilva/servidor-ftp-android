@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- Duas bandejas empilhadas (servidor) com uma seta de transferência. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,3h16a1,1 0 0,1 1,1v4a1,1 0 0,1 -1,1H4A1,1 0 0,1 3,8V4A1,1 0 0,1 4,3zM6.5,5.25a0.75,0.75 0 1,0 0,1.5a0.75,0.75 0 0,0 0,-1.5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,11h16a1,1 0 0,1 1,1v4a1,1 0 0,1 -1,1H4a1,1 0 0,1 -1,-1v-4A1,1 0 0,1 4,11zM6.5,13.25a0.75,0.75 0 1,0 0,1.5a0.75,0.75 0 0,0 0,-1.5z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.25,18.5h1.5v1.69l1.22,-1.22 1.06,1.06L12,23.06 8.97,20.03l1.06,-1.06 1.22,1.22z" />
+</vector>
