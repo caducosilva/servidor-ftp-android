@@ -28,7 +28,7 @@ import java.io.File
 
 /**
  * Mantém o servidor de pé em primeiro plano. O tipo `specialUse` é o único que
- * não tem teto de duração no Android 15 — `dataSync` derrubaria o serviço no
+ * não tem teto de duração no Android 15, `dataSync` derrubaria o serviço no
  * meio de uma cópia grande.
  */
 class FtpService : Service(), ServerListener {

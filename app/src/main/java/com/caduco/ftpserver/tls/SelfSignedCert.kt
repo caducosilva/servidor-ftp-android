@@ -17,7 +17,7 @@ import java.util.TimeZone
  *
  * O Android não expõe uma API pública para isso e as alternativas prontas
  * (BouncyCastle) trariam alguns megabytes só para emitir um certificado. São
- * ~150 linhas de ASN.1 contra uma dependência inteira — vale a pena.
+ * ~150 linhas de ASN.1 contra uma dependência inteira, vale a pena.
  */
 object SelfSignedCert {
 

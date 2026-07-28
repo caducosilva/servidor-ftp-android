@@ -12,7 +12,7 @@ import java.util.concurrent.CopyOnWriteArrayList
 /**
  * Ponto único de verdade sobre o servidor, compartilhado entre o serviço e a
  * tela. Um LiveData resolveria isso, mas seria uma dependência inteira para
- * três campos — aqui basta um punhado de observadores na thread principal.
+ * três campos, aqui basta um punhado de observadores na thread principal.
  */
 object ServerBus {
 

@@ -25,7 +25,7 @@ interface ServerListener {
 
 /**
  * Aceita conexões na porta configurada e entrega cada uma a uma [FtpSession].
- * Escuta em 0.0.0.0, então responde por qualquer interface ativa — Wi-Fi,
+ * Escuta em 0.0.0.0, então responde por qualquer interface ativa, Wi-Fi,
  * tethering, VPN ou dados móveis.
  */
 class FtpServer(

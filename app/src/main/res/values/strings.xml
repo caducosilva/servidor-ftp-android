@@ -92,5 +92,5 @@
 
     <!-- Dica sobre dados móveis -->
     <string name="hint_mobile_title">Sobre conectar pelos dados móveis</string>
-    <string name="hint_mobile_body">O servidor já escuta na interface de dados móveis. Mas a operadora quase sempre coloca o celular atrás de um NAT compartilhado (CGNAT), e aí o IP que aparece aqui não é alcançável pela internet.\n\nO que funciona na prática:\n• Roteador de hotspot do próprio celular — outros aparelhos conectam direto.\n• Uma VPN entre seus dispositivos (Tailscale, ZeroTier, WireGuard): o servidor passa a responder no IP da VPN de qualquer lugar, e é bem mais seguro que expor FTP na internet.\n• Se a sua operadora fornecer IP público, preencha o campo de IP externo e libere a porta.</string>
+    <string name="hint_mobile_body">O servidor já escuta na interface de dados móveis. Mas a operadora quase sempre coloca o celular atrás de um NAT compartilhado (CGNAT), e aí o IP que aparece aqui não é alcançável pela internet.\n\nO que funciona na prática:\n• Roteador de hotspot do próprio celular, outros aparelhos conectam direto.\n• Uma VPN entre seus dispositivos (Tailscale, ZeroTier, WireGuard): o servidor passa a responder no IP da VPN de qualquer lugar, e é bem mais seguro que expor FTP na internet.\n• Se a sua operadora fornecer IP público, preencha o campo de IP externo e libere a porta.</string>
 </resources>

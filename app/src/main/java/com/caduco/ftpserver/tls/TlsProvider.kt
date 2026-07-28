@@ -70,7 +70,7 @@ class TlsProvider(context: Context) {
 
     fun protocols(): Array<String> = enabledProtocols
 
-    /** SHA-256 do certificado, em hexa com dois-pontos — para conferir no cliente. */
+    /** SHA-256 do certificado, em hexa com dois-pontos, para conferir no cliente. */
     fun fingerprint(): String? {
         val cert = certificate ?: run { runCatching { context() }; certificate } ?: return null
         val digest = MessageDigest.getInstance("SHA-256").digest(cert.encoded)

@@ -276,8 +276,8 @@ class MainActivity : AppCompatActivity(), ServerBus.Observer {
             getString(R.string.no_clients)
         } else {
             sessions.joinToString("\n") { s ->
-                val user = s.user ?: "—"
-                val lock = if (s.secure) " 🔒" else ""
+                val user = s.user ?: "-"
+                val lock = if (s.secure) " TLS" else ""
                 "${s.remote}$lock · $user · ${s.activity}"
             }
         }

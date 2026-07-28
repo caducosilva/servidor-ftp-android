@@ -61,7 +61,7 @@ object Listing {
 
     /**
      * Uma entrada MLSD/MLST (RFC 3659). Mais confiável que o LIST porque é
-     * legível por máquina — clientes modernos preferem esta.
+     * legível por máquina, clientes modernos preferem esta.
      */
     fun mlsxLine(f: File, name: String, readOnly: Boolean): String {
         val dir = f.isDirectory

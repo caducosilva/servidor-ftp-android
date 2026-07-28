@@ -417,7 +417,7 @@ class FtpSession(
     }
 
     /**
-     * Abre a escuta passiva na mesma interface em que o cliente chegou — assim
+     * Abre a escuta passiva na mesma interface em que o cliente chegou, assim
      * um celular com Wi-Fi e dados móveis ao mesmo tempo responde sempre pelo
      * caminho certo. Varre a faixa configurada e cai para porta efêmera no fim.
      */

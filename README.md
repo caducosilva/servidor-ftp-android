@@ -3,7 +3,7 @@
 # Servidor FTP
 
 **Servidor FTP/FTPS nativo para Android.** Acesse todos os arquivos do celular a partir
-de qualquer computador da rede — sem nuvem, sem cabo, sem conta em lugar nenhum.
+de qualquer computador da rede, sem nuvem, sem cabo, sem conta em lugar nenhum.
 
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 [![Android 7+](https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84.svg)](#instalar)
@@ -36,20 +36,20 @@ própria, sem biblioteca de FTP de terceiros.
 
 ## Recursos
 
-- **Acesso total ao armazenamento** — listar, navegar, baixar, enviar, renomear,
+- **Acesso total ao armazenamento**: listar, navegar, baixar, enviar, renomear,
   mover, criar pasta e apagar. Inclusive apagar pasta cheia, que o FTP puro não
   prevê e a maioria dos servidores recusa.
 - **FTPS explícito (`AUTH TLS`)** com TLS 1.3, protegendo canal de controle e de
   dados. Certificado autoassinado gerado uma vez e fixo, com a impressão digital
   SHA-256 exibida na tela para você conferir no cliente.
-- **Não cai.** Serviço em primeiro plano do tipo `specialUse` — o único sem teto
-  de duração no Android 15+ — mais *wake lock* de CPU e Wi-Fi. Sobrevive à tela
+- **Não cai.** Serviço em primeiro plano do tipo `specialUse`, o único sem teto
+  de duração no Android 15+, mais *wake lock* de CPU e Wi-Fi. Sobrevive à tela
   apagada e a você tirar o app dos recentes.
 - **Retomar transferência** (`REST`), modo passivo e ativo, IPv4 e faixa de
   portas passivas configurável.
 - **UTF-8 de verdade**: acento, espaço, cedilha, japonês e emoji em nome de
   arquivo, sem corromper nada.
-- **Escuta em todas as interfaces** — Wi-Fi, ponto de acesso, USB tethering, VPN
+- **Escuta em todas as interfaces**: Wi-Fi, ponto de acesso, USB tethering, VPN
   e dados móveis, com o endereço de cada uma listado e rotulado na tela.
 - **Registro ao vivo** de cada comando e resposta, útil para depurar cliente
   esquisito. A senha nunca aparece nele.
@@ -59,7 +59,7 @@ própria, sem biblioteca de FTP de terceiros.
 
 Baixe o APK em [**Releases**](../../releases) e abra no celular. O Android vai
 pedir para liberar "instalar apps desconhecidos" para o seu gerenciador de
-arquivos — é o normal para app fora da Play Store.
+arquivos, é o normal para app fora da Play Store.
 
 Pelo cabo:
 
@@ -94,7 +94,7 @@ direto na barra do explorador de arquivos do Windows ou do Linux.
 | **Somente Wi-Fi** | Desligado, o servidor também responde pela interface de dados móveis. |
 | **Manter Wi-Fi e CPU ativos** | Segura os *wake locks*. Sem isso, transferência longa com a tela apagada fica lenta ou cai. |
 | **Iniciar junto com o celular** | Sobe o servidor depois de reiniciar. |
-| **Faixa de portas passivas** | 50000–50100. Só mexa para liberar portas específicas num firewall. |
+| **Faixa de portas passivas** | 50000,50100. Só mexa para liberar portas específicas num firewall. |
 | **IP externo a anunciar** | Preencha se o celular estiver atrás de NAT com a porta redirecionada. |
 
 ## Segurança
@@ -104,17 +104,17 @@ sério exigiu algum cuidado:
 
 - **A senha é aleatória desde a primeira execução.** A instalação nunca nasce
   aberta esperando você lembrar de fechá-la.
-- **Comparação de senha em tempo constante**, e 1,5 s de atraso a cada tentativa
+- **Comparação de senha em tempo constante**: e 1,5 s de atraso a cada tentativa
   errada. Isso derruba a taxa de tentativa em massa a um patamar em que atacar
   não compensa.
 - **Prisão de diretório testada.** Todo caminho é canonicalizado antes de
-  qualquer acesso — `../../../..` para na raiz e link simbólico apontando para
+  qualquer acesso, `../../../..` para na raiz e link simbólico apontando para
   fora é recusado. Tem teste automatizado para os dois casos.
 - **A senha nunca vai para o registro.** O comando `PASS` aparece como
   `PASS ***` (visível na terceira captura de tela).
 - **A identidade TLS é estável.** O certificado é gerado uma vez e guardado num
   PKCS#12 no armazenamento privado do app, então a impressão digital não muda a
-  cada reinício — é ela que faz o papel de autoridade certificadora aqui.
+  cada reinício, é ela que faz o papel de autoridade certificadora aqui.
 
 **FTP sem TLS manda a senha legível na rede.** Na sua rede doméstica isso é um
 risco aceitável. Em Wi-Fi de café, hotel ou aeroporto, ligue **Exigir FTPS**.
@@ -126,19 +126,19 @@ verificado no aparelho: com o Wi-Fi desligado, o socket segue em `*:2121` e o
 celular fica com IP em `rmnet_data0`.
 
 O limite não está no app, está na operadora. O IP que ela entrega é algo como
-`10.37.89.46` — endereço privado dentro do CGNAT dela. Ninguém na internet
+`10.37.89.46`, endereço privado dentro do CGNAT dela. Ninguém na internet
 consegue abrir conexão para esse IP, porque ele não existe fora da rede da
 operadora. **Nenhum app de FTP contorna isso**, e desconfie de qualquer um que
 prometa o contrário.
 
 O que funciona de verdade:
 
-1. **VPN entre os seus aparelhos** — Tailscale, ZeroTier ou WireGuard. Cada
+1. **VPN entre os seus aparelhos**, Tailscale, ZeroTier ou WireGuard. Cada
    dispositivo ganha um IP privado e fixo que funciona de qualquer lugar do
    mundo. O servidor passa a responder nele automaticamente, e o endereço
    aparece na lista rotulado como "VPN". É também muito mais seguro do que
    deixar um FTP exposto na internet aberta. É o caminho recomendado.
-2. **Ponto de acesso do próprio celular** — quem conectar nele enxerga o
+2. **Ponto de acesso do próprio celular**, quem conectar nele enxerga o
    servidor direto.
 3. **IP público**, se a sua operadora fornecer: preencha o campo "IP externo" e
    redirecione a porta.
@@ -158,7 +158,7 @@ python3 teste/teste_ftp.py 192.168.0.15 2121 android SUA_SENHA
 | Mesma coisa com a tela apagada | 8,3 / 10,3 MB/s, íntegro |
 | App em segundo plano e removido dos recentes | serviço sobrevive |
 | FTPS explícito, incluindo `PROT P` no canal de dados | TLS 1.3 |
-| `REST` — retomar download interrompido | byte a byte correto |
+| `REST`, retomar download interrompido | byte a byte correto |
 | Nome com acento, espaço, japonês e emoji | preservado |
 | Fuga da raiz via `../../..` e via `SIZE` fora da árvore | bloqueado |
 | Modo ativo (`PORT`) e 4 clientes simultâneos | ok |
@@ -182,7 +182,7 @@ os clientes atuais realmente usam: 3659 (`MLSD`/`SIZE`/`MDTM`/`REST`), 2428
 ### Certificado X.509 montado em DER puro
 
 O Android não expõe API pública para emitir certificado autoassinado, e a saída
-padrão seria o BouncyCastle — vários megabytes para gerar um único certificado.
+padrão seria o BouncyCastle, vários megabytes para gerar um único certificado.
 `SelfSignedCert.kt` escreve o ASN.1 na mão: ~150 linhas contra uma dependência
 inteira. Vale a leitura se você nunca viu de perto como um certificado é
 construído byte a byte.
@@ -202,7 +202,7 @@ de responder `150` ao cliente. Só que o cliente espera o `150` para então mand
 o `ClientHello`. Os dois lados ficavam parados esperando um pelo outro, até o
 tempo esgotar.
 
-Em FTP simples nada disso aparecia — todos os testes passavam. A correção foi
+Em FTP simples nada disso aparecia, todos os testes passavam. A correção foi
 separar `openDataConnection()` (aceita o socket) de `secureData()` (envolve em
 TLS), com o `150` entre os dois.
 
@@ -234,7 +234,7 @@ EOF
 ./gradlew assembleRelease
 ```
 
-O `.gitignore` já bloqueia `*.jks` e `keystore.properties` — chave de assinatura
+O `.gitignore` já bloqueia `*.jks` e `keystore.properties`, chave de assinatura
 não vai para repositório nenhum, nunca.
 
 ## Estrutura
@@ -259,7 +259,7 @@ app/src/main/java/com/caduco/ftpserver/
 
 ## Licença
 
-[MIT](LICENSE) — use, modifique e redistribua à vontade, inclusive
+[MIT](LICENSE), use, modifique e redistribua à vontade, inclusive
 comercialmente. Só mantenha o aviso de copyright.
 
 ## Autor
@@ -267,4 +267,4 @@ comercialmente. Só mantenha o aviso de copyright.
 **Carlos Eduardo**
 [GitHub @caducosilva](https://github.com/caducosilva) · [Instagram @caducosilva](https://www.instagram.com/caducosilva/)
 
-Se este projeto te foi útil, uma ⭐ ajuda outras pessoas a encontrá-lo.
+Se este projeto te foi útil, deixar uma estrela ajuda outras pessoas a encontrá-lo.
