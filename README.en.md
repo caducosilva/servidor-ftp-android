@@ -226,6 +226,7 @@ Just keep the copyright notice.
 
 ## Author
 
-**Carlos Eduardo** — [@caducosilva](https://github.com/caducosilva)
+**Carlos Eduardo**
+[GitHub @caducosilva](https://github.com/caducosilva) · [Instagram @caducosilva](https://www.instagram.com/caducosilva/)
 
 If this was useful, a ⭐ helps other people find it.

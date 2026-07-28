@@ -264,6 +264,7 @@ comercialmente. Só mantenha o aviso de copyright.
 
 ## Autor
 
-**Carlos Eduardo** — [@caducosilva](https://github.com/caducosilva)
+**Carlos Eduardo**
+[GitHub @caducosilva](https://github.com/caducosilva) · [Instagram @caducosilva](https://www.instagram.com/caducosilva/)
 
 Se este projeto te foi útil, uma ⭐ ajuda outras pessoas a encontrá-lo.
