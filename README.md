@@ -268,3 +268,11 @@ comercialmente. Só mantenha o aviso de copyright.
 [GitHub @caducosilva](https://github.com/caducosilva) · [Instagram @caducosilva](https://www.instagram.com/caducosilva/)
 
 Se este projeto te foi útil, deixar uma estrela ajuda outras pessoas a encontrá-lo.
+
+## Contato
+
+Autor: Carlos Eduardo
+
+- LinkedIn: https://www.linkedin.com/in/carlos-da-silva20ba5740a
+- Instagram: https://www.instagram.com/caducosilva
+- GitHub: https://github.com/caducosilva
