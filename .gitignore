@@ -1,21 +1,33 @@
-# --- NUNCA versionar: chave de assinatura e suas senhas ---
-app/keystore.properties
-*.jks
-*.keystore
-*.p12
+# Credenciais e sessões — NUNCA versionar
+*.env
+.env*
+credentials*.json
+*token*.json
+*api*key*.json
+cookies/
+*.cookies
+cookies.txt
+*-profile/
 
-# --- ambiente local ---
-local.properties
-env.sh
+# Dados pessoais
+*.db
+*.sqlite*
+config.json
+logs/
+
+# Python / Node / Flutter / Android
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.next/
 .idea/
-*.iml
-
-# --- artefatos de build ---
 .gradle/
 build/
-app/build/
-captures/
-.cxx/
-*.apk
-*.aab
-.kotlin/
+
+# Sistema
+desktop.ini
+Thumbs.db
+.DS_Store
